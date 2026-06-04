@@ -83,16 +83,16 @@
 
 	<div class="flex flex-col gap-8 my-10">
 		<div>
-			<Label class="text-black text-xl font-bold ">Pub key</Label>
+			<Label class="text-slate-300 text-xl font-bold ">Pub key</Label>
 			<Input
-				class="bg-slate-300"
+				class="bg-slate-800 text-slate-200 border-slate-600"
 				bind:value={addr}
 				on:change={storeAddr}
 			/>
 
-			<Label class="text-black text-xl font-bold ">Priv key</Label>
+			<Label class="text-slate-300 text-xl font-bold ">Priv key</Label>
 			<Input
-				class="bg-slate-300"
+				class="bg-slate-800 text-slate-200 border-slate-600"
 				bind:value={priv}
 				on:change={storePriv}
 			/>
@@ -107,7 +107,7 @@
 		<Card
 			padding="xl"
 			size="md"
-			class="rounded-3xl border-gray-300 items-center  bg-gray-400 m-auto"
+			class="rounded-3xl border-slate-700 items-center bg-slate-800/60 m-auto"
 		>
 			<Wallet address={addr} pasword={priv} />
 		</Card>

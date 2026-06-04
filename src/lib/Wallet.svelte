@@ -106,7 +106,7 @@
 
 <Modal bind:open={openModalWalletSaldoHistory} autoclose>
 	<div class="m-auto flex justify-center">
-		<WalletSaldoHistory />
+		<WalletSaldoHistory {listTransactions} />
 	</div>
 </Modal>
 
@@ -124,7 +124,7 @@
 
 <div class="flex items-center flex-wrap gap-4">
 
-	<h1 class="text-gray-800 text-3xl sixa-max">{saldoFormateado}</h1>
+	<h1 class="text-slate-200 text-3xl sixa-max">{saldoFormateado}</h1>
 	<ButtonGroup>
 		<Button
 			class="bg-gray-300"
